@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="icon" href="moon.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liburanku</title>
+    <style>
+      body {
+        font-family: 'Arial', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #105d09;
+        color: #1b4118;
+        min-height: 100vh;
+      }
+      header {
+        background: #105d09;
+        color: rgb(135, 230, 155);
+        text-align: center;
+        padding: 0 0 22px 0;
+        box-shadow: 0 2px 25px rgba(35, 101, 23, 0.07);
+      }
+      nav {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 70px;
+        background: #033d1d;
+      }
+      nav a {
+        color: #aade9c;
+        text-decoration: none;
+        padding: 0 32px;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 70px;
+        display: inline-block;
+        transition: background .15s;
+        border-radius: 8px;
+      }
+      nav a:hover, nav a.active {
+        background: #033d1d;
+        color: #aade9c;
+      }
+      h1 {
+        font-size: 2.1em;
+        font-weight: bold;
+        margin-top: 18px;
+        margin-bottom: 6px;
+      }
+      section {
+        max-width: 650px;
+        margin: 44px auto 38px auto;
+        padding: 30px 28px 28px 28px;
+        background: #b3d8c6;
+        border-radius: 16px;
+        box-shadow: 0 8px 32px rgba(18, 90, 18, 0.12);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .center {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin: 30px 0 20px 0;
+      }
+      .center img {
+        width: 260px;
+        max-width: 98vw;
+        height: auto;
+        border-radius: 16px;
+        box-shadow: 0 4px 16px rgba(41, 125, 47, 0.12);
+        margin-bottom: 6px;
+        background: #033d1d;
+        display: block;
+        object-fit: unset;
+      }
+      figcaption {
+        font-size: 1.12em;
+        font-weight: 500;
+        padding-top: 2px;
+        color: #aade9c;
+        text-align: center;
+      }
+      .left {
+        text-align: left;
+        width: 100%;
+      }
+      p {
+        font-size: 1.09em;
+        line-height: 1.7;
+        margin-top: 10px;
+        margin-bottom: 16px;
+      }
+      b {
+        color: #0c2c03;
+      }
+      .gallery-title {
+        font-size: 1.19em;
+        font-weight: bold;
+        color: #0c2c03;
+        margin-top: 26px;
+        margin-bottom: 15px;
+        letter-spacing: .5px;
+      }
+      .gallery-flex {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 13px;
+        justify-content: center;
+        margin: 0 0 16px 0;
+        width: 100%;
+      }
+      .gallery-flex img {
+        width: 128px;
+        height: 88px;
+        border-radius: 10px;
+        object-fit: contain; /* gambar selalu utuh! */
+        box-shadow: 0 2px 8px rgba(41, 125, 47, 0.12);
+        background: #eaeaea;
+        transition: transform 0.2s;
+        display: block;
+      }
+      .gallery-flex img:hover {
+        transform: scale(1.08);
+        box-shadow: 0px 4px 16px rgba(41, 125, 47, 0.12);
+      }
+      footer {
+        background-color: #033d1d;
+        color: #0c2c03;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 30px;
+        font-size: 0.95em;
+        border-radius: 0 0 10px 10px;
+      }
+      @media (max-width:700px) {
+        section { max-width:97vw; padding: 14px 3vw;}
+        .center img { width:96vw; max-width:260px; }
+        .gallery-flex img { width: 44vw; max-width: 148px; height: 70px; }
+        nav a { padding: 0 14px; font-size: 1em; line-height: 44px;}
+        h1 { font-size: 1.2em;}
+      }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="myholiday.html" class="active">My Holiday</a>
+            <a href="registration.html">Registration</a>
+        </nav>
+        <h1>My Holiday Is In Jakarta</h1>
+    </header>
+    <section>
+        <p><b>Nama:</b>Karistin Simbolon</p>
+        <p><b>NIM:</b>2482003</p>
+        <div class="center">
+            <img src="https://www.sapx.id/blog/wp-content/uploads/2024/09/Staff-Packing-1296x700.jpg"" alt="Jualan Online">
+            <figcaption><b>Paking Pesanan Online</b></figcaption>
+        </div>
+       <b>Selama liburan di Jakarta</b>, saya menghabiskan banyak waktu bekerja di toko milik kakak saya yang berfokus pada penjualan online. Setiap hari, <i>aktivitas utama saya adalah menyiapkan barang pesanan customer yang akan dikirim ke berbagai daerah</i>.Selain itu, saya juga sering ikut dalam kegiatan live streaming di platform seperti Shopee dan TikTok untuk mempromosikan produk yang dijual.Jika masih ada waktu luang, saya membantu melakukan proses packing agar semua pesanan bisa sampai tepat waktu.Meskipun sebagian besar hari-hari saya diisi dengan rutinitas tersebut, saya juga sempat sekali jalan-jalan, kalau tidak salah ke kolam renang untuk sekadar melepas penat.
+    </p>
+    <p class="center">
+    Setelah berhenti bekerja di toko pada tanggal 12, saya masih memiliki cukup banyak waktu liburan karena kuliah masuk pada tanggal 25 agustus. Sisa waktu liburan itu saya gunakan untuk membantu kakak saya dalam proses pembangunan rumah di lantai dua. Rencananya, lantai dua itu juga akan dipakai untuk usaha toko online. Setiap hari saya ikut terlibat dalam kegiatan sederhana, seperti membantu mengangkat bahan, menyiapkan minuman beserta makanan tukang. 
+    </p>
+    <p class="left">
+        Pada tanggal 23 agustus, saya kembali ke kampus untuk mempersiapkan perkuliahan yang akan segera dimulai. Dengan demikian, liburan saya pun berakhir dengan cukup sederhana, namun tetap bermanfaat. Selama liburan, saya tidak hanya bekerja di toko online milik kakak saya, tetapi juga ikut membantu pembangunan di lantai dua rumahnya. Walaupun tidak ada banyak jalan-jalan, pengalaman tersebut memberi pelajaran penting tentang kerja keras, tanggung jawab. Terima kasih, sekian cerita singkat tentang liburan saya. Semoga diliburan berikutnya nanti saya bisa merasakan liburan yang lebih menyenangkan dan berkesan.
+    </p>        </p>
+        <div class="gallery-title">Galeri Foto Liburan</div>
+        <div class="gallery-flex">
+          <img src="Foto1.jpg" alt="Foto Cepol Rambut">
+          <img src="Foto2.jpg" alt="Foto Sirkam Rambut">
+          <img src="Foto3.jpg" alt="Foto Bando Brokat">
+          <img src="Foto4.jpg" alt="Foto Jedai Kamboja h1">
+          <img src="Foto5.jpg" alt="Foto Serba 5000 h2">
+          <img src="Foto6.jpg" alt="Foto Ikat Rambut">
+          <img src="Foto7.jpg" alt="Foto Ke Museum">
+        </div>
+    </section>
+    <footer>
+      &copy; 2025 Karistin Simbolon. All rights reserved.
+    </footer>
+</body>
+</html>
